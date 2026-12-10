@@ -4,7 +4,7 @@ import { type User } from '@/types';
 
 export function UserInfo({ user, showEmail = false }: { user: User; showEmail?: boolean }) {
     const getInitials = useInitials();
-    const displayName = (user as User & { nama?: string }).nama ?? user.name ?? '';
+    const displayName = (user as User & { nama?: string }).nama ?? user.nama ?? '';
 
     return (
         <>
